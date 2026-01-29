@@ -1,0 +1,14 @@
+/Users/kevinreyes/Developer/code playground /C#/TestProject/bin/Debug/net10.0/TestProject
+/Users/kevinreyes/Developer/code playground /C#/TestProject/bin/Debug/net10.0/TestProject.deps.json
+/Users/kevinreyes/Developer/code playground /C#/TestProject/bin/Debug/net10.0/TestProject.runtimeconfig.json
+/Users/kevinreyes/Developer/code playground /C#/TestProject/bin/Debug/net10.0/TestProject.dll
+/Users/kevinreyes/Developer/code playground /C#/TestProject/bin/Debug/net10.0/TestProject.pdb
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/TestProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/TestProject.AssemblyInfoInputs.cache
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/TestProject.AssemblyInfo.cs
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/TestProject.csproj.CoreCompileInputs.cache
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/TestProject.dll
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/refint/TestProject.dll
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/TestProject.pdb
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/TestProject.genruntimeconfig.cache
+/Users/kevinreyes/Developer/code playground /C#/TestProject/obj/Debug/net10.0/ref/TestProject.dll
